@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table, th, td {
+  border:1px solid black;
+  border-collapse: collapse;
+}
+</style>
+</head>
+<body>
+<div class="row">
+  <div class="column">
+    <table style="width:70%">
+    <thead>
+                                                <tr>
+                                                    <th style="text-align: center; width: 25%;">1</th>
+                                                    <th style="text-align: center; width: 50%;">2</th>
+                                                    <th style="text-align: center; width: 25%;">3</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <?php foreach ($print as $rs) { ?>
+                                                    <tr> 
+                                                        <td></td>
+                                                        <td align="center"><br><?= $rs->equipment_sub_name.'<br>'.$rs->equipment_full_num.'<br>วันที่ได้มา: '.$rs->date_received.' ราคา: '.$rs->equipment_sub_price.'<br>หน่วยงาน/แผนก: '.$rs->department_sub_name; ?></td>
+                                                        <td></td>
+                                                        
+                                                    </tr>
+                                                <?php  } ?>
+
+                                            </tbody>
+    </table>
+  </div>
+</div>
+
+</body>
+</html>
